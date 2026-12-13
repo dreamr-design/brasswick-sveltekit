@@ -1,0 +1,1 @@
+export const load = () => ({"title":"About the roastery | Brasswick Roasting Co., Tacoma","description":"How two friends, a one-kilo roaster and a 1962 drum named Mabel became Brasswick: our story, the crew, how we buy, and twelve years of roasting in Tacoma."});

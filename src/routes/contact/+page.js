@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Contact | Brasswick Roasting Co., Tacoma coffee roaster","description":"Write to Brasswick about an order, a subscription box, a wholesale tasting for your café or a gift, or find the Saturday tasting bar at 1620 Foundry Row."});

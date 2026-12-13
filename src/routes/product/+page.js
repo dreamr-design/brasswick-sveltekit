@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Kiambu AA, light roast Kenyan coffee | Brasswick Roasting Co.","description":"Kiambu AA: a washed Kenyan from 1,750 meters with blackcurrant, hibiscus and demerara. 340 g, roasted light on Monday, whole bean or ground to order."});
